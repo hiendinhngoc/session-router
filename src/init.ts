@@ -124,7 +124,7 @@ export async function runInit(): Promise<void> {
     console.log("Next steps:");
     console.log("  1. Create a Telegram Forum group (enable Topics)");
     console.log("  2. Add your bot to the group as admin");
-    console.log('  3. Create topics named after your projects (e.g. "vensport")');
+    console.log('  3. Create topics named after your projects (e.g. "my-webapp")');
     console.log("  4. Run: npx session-router start");
     console.log("");
   } finally {

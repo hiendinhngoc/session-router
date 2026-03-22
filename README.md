@@ -4,8 +4,8 @@ Project-aware routing layer for Claude Code via Telegram. Each Forum topic maps 
 
 ```
 Telegram Forum Group
-  ├── Topic: "vensport"     → Claude Code in /repos/vensport
-  ├── Topic: "shopify-app"  → Claude Code in /repos/shopify-app
+  ├── Topic: "my-webapp"    → Claude Code in /repos/my-webapp
+  ├── Topic: "api-server"   → Claude Code in /repos/api-server
   └── Topic: "General"      → Claude Code (no project context)
 ```
 
@@ -48,7 +48,7 @@ This creates `config/projects.yml` with your bot token, user ID, and projects.
 1. Create a new Telegram group
 2. Go to group settings → enable **Topics**
 3. Add your bot to the group as **admin**
-4. Create topics named after your project keys (e.g., "vensport", "shopify-app")
+4. Create topics named after your project keys (e.g., "my-webapp", "api-server")
 
 ### 4. Start the Bot
 
@@ -101,14 +101,14 @@ defaults:
   timeout: 120
 
 projects:
-  vensport:
-    name: "Vensport"
-    repo: "/path/to/repos/vensport"
-    description: "Rails e-commerce platform"
+  my-webapp:
+    name: "My Webapp"
+    repo: "/path/to/repos/my-webapp"
+    description: "Next.js web application"
     tools: [Read, Edit, Bash, Glob, Grep]
     max_turns: 15
     system_prompt: |
-      You are working on Vensport, a Rails e-commerce platform.
+      You are working on My Webapp, a Next.js web application.
 ```
 
 See `config/projects.yml.example` for a full example.

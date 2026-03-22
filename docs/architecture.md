@@ -8,8 +8,8 @@ context, memory, and tool access.
 
 ```
 Telegram Forum Group
-  ├── Topic: "vensport"     → Claude Code in /repos/vensport
-  ├── Topic: "shopify-app"  → Claude Code in /repos/shopify-app
+  ├── Topic: "my-webapp"    → Claude Code in /repos/my-webapp
+  ├── Topic: "api-server"   → Claude Code in /repos/api-server
   ├── Topic: "ai-tools"     → Claude Code in /repos/ai-tools
   └── Topic: "General"      → Claude Code (no project context)
                 ↓
@@ -70,7 +70,7 @@ Claude Code CLI (per-project working directory)
         ↓
 11. Router updates session store with new session_id
         ↓
-12. Bot formats response with project prefix: [Vensport] ...
+12. Bot formats response with project prefix: [My Webapp] ...
         ↓
 13. Bot splits long messages and sends to Telegram
 ```

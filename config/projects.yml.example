@@ -22,10 +22,10 @@ defaults:
   timeout: 120  # seconds
 
 projects:
-  vensport:
-    name: "Vensport"
-    repo: "/path/to/repos/vensport"
-    description: "Rails e-commerce platform"
+  my-webapp:
+    name: "My Webapp"
+    repo: "/path/to/repos/my-webapp"
+    description: "Next.js web application"
     tools:
       - Read
       - Edit
@@ -34,13 +34,13 @@ projects:
       - Grep
     max_turns: 15
     system_prompt: |
-      You are working on Vensport, a Rails e-commerce platform.
-      Tech stack: Ruby on Rails, PostgreSQL, Sidekiq, Hotwire.
+      You are working on My Webapp, a Next.js web application.
+      Tech stack: Next.js, TypeScript, PostgreSQL, Prisma.
 
-  shopify-app:
-    name: "Shopify App"
-    repo: "/path/to/repos/shopify-app"
-    description: "Shopify embedded app"
+  api-server:
+    name: "API Server"
+    repo: "/path/to/repos/api-server"
+    description: "REST API backend"
     tools:
       - Read
       - Edit
