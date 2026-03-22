@@ -1,0 +1,48 @@
+# Session Router — Project Configuration
+#
+# Copy this file to projects.yml and customize for your setup.
+# Or run: npx session-router init
+#
+# Each project key is used for auto-binding (matched against Telegram topic names).
+# Use lowercase, hyphen-separated keys.
+
+telegram:
+  bot_token: "YOUR_BOT_TOKEN_HERE"
+  # Your Telegram user ID(s) — only these users can interact with the bot.
+  # Send /start to @userinfobot to find your ID.
+  allowed_users:
+    - 123456789
+
+defaults:
+  tools:
+    - Read
+    - Glob
+    - Grep
+  max_turns: 10
+  timeout: 120  # seconds
+
+projects:
+  vensport:
+    name: "Vensport"
+    repo: "/path/to/repos/vensport"
+    description: "Rails e-commerce platform"
+    tools:
+      - Read
+      - Edit
+      - Bash
+      - Glob
+      - Grep
+    max_turns: 15
+    system_prompt: |
+      You are working on Vensport, a Rails e-commerce platform.
+      Tech stack: Ruby on Rails, PostgreSQL, Sidekiq, Hotwire.
+
+  shopify-app:
+    name: "Shopify App"
+    repo: "/path/to/repos/shopify-app"
+    description: "Shopify embedded app"
+    tools:
+      - Read
+      - Edit
+      - Bash
+    max_turns: 10
